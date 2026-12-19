@@ -92,6 +92,11 @@ blockquote{font:italic 20px/1.5 var(--serif);border-left:3px solid var(--accent)
 .price{font:italic 23px var(--serif);margin:12px 0 18px}
 .full{width:100%}
 .buy-card .micro{margin-top:12px}
+.payment-details summary{padding:15px 25px;list-style:none}
+.payment-details summary:after{content:none}
+.payment-instructions{margin-top:18px;color:var(--muted);font-size:15px}
+.payment-instructions h4{font:normal 23px var(--serif);color:var(--green)}
+.payment-instructions p{margin:10px 0}
 .faq{max-width:850px}
 .faq .accordion{margin-top:28px}
 footer{background:var(--green);color:#f8f5ed;padding:32px 0 20px}
