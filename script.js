@@ -17,10 +17,4 @@ document.addEventListener("keydown", event => {
 
 const config = window.PSIA_CONFIG || {};
 const price = document.querySelector("#price");
-const checkout = document.querySelector("#checkout");
-const status = document.querySelector("#checkout-info");
 if (config.price) price.textContent = config.price;
-if (config.checkoutUrl) {
-  checkout.href = config.checkoutUrl;
-  status.textContent = "Przejdziesz do koszyka platformy sprzedażowej.";
-}
