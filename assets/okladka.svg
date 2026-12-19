@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 520" role="img" aria-labelledby="title">
+<title id="title">Ilustrowana okładka Czysty dom ze szczeniakiem</title>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f8ead3"/><stop offset="1" stop-color="#e7c9a0"/></linearGradient>
+ <linearGradient id="fur" x2=".8" y2="1"><stop stop-color="#e7ae65"/><stop offset=".55" stop-color="#c8813e"/><stop offset="1" stop-color="#a95c2d"/></linearGradient>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#f9d79c"/><stop offset="1" stop-color="#d29553"/></linearGradient>
+ <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7 7 0" stroke="#996b40" stroke-opacity=".15" stroke-width="1"/></pattern>
+ <clipPath id="arch"><path d="M38 435V295a152 152 0 0 1 304 0v140Z"/></clipPath>
+</defs>
+<path fill="url(#paper)" d="M0 0h380v520H0z"/>
+<path fill="none" stroke="#ad8054" stroke-width="1" d="M13 13h354v494H13z"/>
+<text x="190" y="40" text-anchor="middle" fill="#795636" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">PSIA PRACOWNIA</text>
+<text x="190" y="88" text-anchor="middle" fill="#3c3028" font-family="Georgia,serif" font-size="38" font-weight="bold">Czysty dom</text>
+<text x="190" y="126" text-anchor="middle" fill="#3c3028" font-family="Georgia,serif" font-size="30" font-style="italic">ze szczeniakiem</text>
+<path d="M143 144h94" stroke="#ad8054"/>
+<g clip-path="url(#arch)">
+ <path fill="#9eaa8e" d="M35 140h310v300H35z"/>
+ <path fill="#d6d5aa" d="M56 185h117v170H56z"/>
+ <path fill="#f3d9a2" d="M64 195h101v140H64z"/>
+ <path fill="#a5ad85" d="M64 285q22-32 48-12t53-20v82H64z"/>
+ <path fill="#6e886d" d="M64 310q24-18 50-8t51-24v57H64z"/>
+ <path stroke="#b48d61" stroke-width="6" fill="none" d="M113 195v140M64 260h101"/>
+ <path fill="#c59c6d" d="M32 355h316v91H32z"/>
+ <path stroke="#ad8559" fill="none" d="M38 377h304M38 409h304M85 355 65 435m111-80-8 80m90-80 30 80"/>
+ <ellipse cx="198" cy="421" rx="123" ry="17" fill="#a57a52" opacity=".55"/>
+ <path d="M278 350q-4-55 11-95m-10 75q-32-37-35-57m37 46q24-38 42-50" fill="none" stroke="#536f54" stroke-width="4"/>
+ <g fill="#607b58"><ellipse cx="291" cy="264" rx="10" ry="27" transform="rotate(18 291 264)"/><ellipse cx="252" cy="283" rx="10" ry="25" transform="rotate(-39 252 283)"/><ellipse cx="309" cy="281" rx="10" ry="24" transform="rotate(45 309 281)"/><ellipse cx="279" cy="299" rx="8" ry="22" transform="rotate(-22 279 299)"/></g>
+ <path d="M260 339h39l-5 32q-14 8-29 0z" fill="#9a6347"/>
+ <path d="M237 386q36-2 48-30 6-14 12-10 7 7-5 28-14 25-52 27" fill="url(#fur)" stroke="#a96535" stroke-width="2"/>
+ <path d="M154 299q-17 33-19 79-2 27 21 38l78 1q24-12 21-40-4-47-30-80z" fill="url(#fur)" stroke="#a96535" stroke-width="2"/>
+ <path d="M173 308q-14 26-10 57 4 22 26 33 31-6 34-33 4-31-16-58z" fill="url(#light)"/>
+ <path d="M145 350q-10 28-9 58-5 11 8 15h25q12-2 8-12l-4-53" fill="url(#fur)" stroke="#a96535" stroke-width="2"/>
+ <path d="M211 357q6 29 6 54-5 11 8 13h26q10-2 6-11l-13-61" fill="url(#fur)" stroke="#a96535" stroke-width="2"/>
+ <path d="M139 226q-30 2-36 37-6 36 13 61 11 9 23-6l18-54m75-39q30 1 38 38 8 33-10 56-10 13-22 0l-17-53" fill="#ab6735" stroke="#95552c" stroke-width="3"/>
+ <path d="M130 257q1-44 53-51 49-7 65 36 10 30-7 61-16 29-53 34-36 0-51-28-11-21-7-52z" fill="url(#fur)" stroke="#a96535" stroke-width="2"/>
+ <path d="M143 269q4-18 21-21 13 0 20 12m21-2q11-15 25-9 11 5 13 19" fill="none" stroke="#a96535" stroke-width="4" stroke-linecap="round"/>
+ <ellipse cx="159" cy="270" rx="6" ry="8" fill="#382b23"/><ellipse cx="222" cy="268" rx="6" ry="8" fill="#382b23"/>
+ <circle cx="161" cy="267" r="2" fill="#fff3d4"/><circle cx="224" cy="265" r="2" fill="#fff3d4"/>
+ <path d="M159 288q11-19 32-13 18-6 32 12 11 21-8 33-23 13-46-1-18-11-10-31z" fill="url(#light)"/>
+ <path d="M177 285q14-7 28-1 4 6-6 13-8 7-15 0-10-7-7-12z" fill="#493127"/>
+ <path d="M191 298v8m0 0q-10 10-19 2m19-2q10 10 19 1" stroke="#67432c" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <path d="M149 328q37 19 83-1l-4 12q-40 20-76 0z" fill="#657c69"/><circle cx="192" cy="347" r="7" fill="#c99746" stroke="#986e36"/>
+ <path d="M144 415v6m8-6v7m9-7v7m65-7v7m9-7v7m8-7v6" stroke="#a96535" stroke-width="1.5"/>
+</g>
+<path d="M38 435V295a152 152 0 0 1 304 0v140Z" fill="none" stroke="#ad8054" stroke-width="2"/>
+<text x="190" y="463" text-anchor="middle" fill="#5f4935" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.2">PRAKTYCZNY PORADNIK</text>
+<text x="190" y="483" text-anchor="middle" fill="#795636" font-family="Georgia,serif" font-size="13" font-style="italic">Plan nauki czystości na 14 dni</text>
+</svg>
